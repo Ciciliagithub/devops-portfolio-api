@@ -9,6 +9,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      code-ql-groups:
+        patterns: 
+          - 'github/codeql-action*'
+        applies-to: version-updates
 
   - package-ecosystem: "docker"
     directory: "/"
